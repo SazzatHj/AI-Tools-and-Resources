@@ -20,6 +20,7 @@ A curated list of practical Artificial Intelligence (AI) tools, prompt engineeri
 | **ChatGPT** | LLM / Chatbot | General text generation, coding, and brainstorming | [Visit Tool](https://chatgpt.com) |
 | **Claude** | Natural Language | High-reasoning writing and long-document analysis | [Visit Tool](https://claude.ai) |
 | **Google Gemini** | Multimodal AI | Real-time search, research, and multimodal analysis | [Visit Tool](https://gemini.google.com) |
+| **LobbyClip** | Photo-to-video AI | Short duo videos from two photos of friends, couples or pets; paid credits from $4.99, with a limited Google-sign-in trial | [Visit Tool](https://www.lobbyclip.com/) |
 
 ---
 
